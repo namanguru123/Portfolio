@@ -2,11 +2,14 @@ let main = document.querySelector("#main");
 let frame;
 let element;
 
-let circles = document.querySelectorAll(".circle");
+let circles = document.querySelectorAll("#circle");
+
 
 function mousemover(frame, element){
     frame.addEventListener('mousemove', (dets) => {
-        element.style.transform = `translate(${dets.screenX}px, ${dets.screenY}px)`;
+        window.requestAnimationFrame(() => {
+            element.style.transform = `translate(${dets.clientX - element.offsetWidth/4}px, ${dets.clientY - element.offsetHeight/4}px)`;
+        })
     })
 }
 
@@ -50,7 +53,7 @@ gsap.from("#nav", {
     y : '-100',
     duration : 1,
     opacity : 0,
-    delay : 5,
+    delay : 2,
 })
 
 let h1s = document.querySelectorAll(".be");
