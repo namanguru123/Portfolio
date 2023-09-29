@@ -14,7 +14,7 @@ function mousemover(frame, element){
 }
 
 circles.forEach(circle => {
-    mousemover(main, circle);
+    mousemover(window, circle);
 });
 
 let downi = document.querySelector(".down-icons");
