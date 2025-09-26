@@ -6,84 +6,139 @@
     <title>Document</title>
     <link href="https://cdn.jsdelivr.net/npm/remixicon@3.5.0/fonts/remixicon.css" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
-  
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/locomotive-scroll@3.5.4/dist/locomotive-scroll.css">
+    <script src="https://unpkg.com/imagesloaded@5/imagesloaded.pkgd.min.js"></script>
+
 </head>
 <body>
     
-    
-    <div class="loading">
+    <div id="circle"></div>
+
+    <div data-scroll-container>
+        <div class="loading">
         <h2>
-            Loading 
+            Hello
         </h2>
 
         <div class="loader"></div>
     </div>
     
-        
-        <div id="main" data-scroll-container>
-            <span id="circle"></span>
-            <div id="home">
-                
-                <div id="nav">
-                    <a href="">Naman Sharma</a>
-                    <h2 class="smalla">MENU+ <div class="line"></div></h2>
-                </div>
     
-                <div id="heading">
-                    <div class="bounding">
-                        <h1 class="be">
-                            Frontend
-                        </h1>
-                    </div>
-                    <div id="head2">
-                        <h1 id="h12" class="be">Developer </h1>
-                        <h5 class="smallh5">Based in React</h5>
-                    
-                    </div>
-                    
-                </div>
-    
-                <div id="smallheading">
-                    <h5 class="smallh5">Available for Freelance</h5>
-                    <h5 class="smallh5">work from Sep 15'</h5>
-                </div>
-                <div id="home-footer">
-                    <a href="" class="smalla">
-                        <SPan>Currently working at ACM <i class="ri-arrow-right-up-line"></i> </SPan><div class="line"></div>
-                    </a>
-                    <a href="" id="a2" class="smalla">
-                        <span>Internpe Ambassdor <i class="ri-arrow-right-up-line"></i></span> <div class="line"></div>
-                    </a>
-    
-                    <div class="down-icons smalla" >
-                        <div class="down-icon"><i class="ri-arrow-down-line" id="di"></i></div>
-                    </div>
-    
+    <div id="main" data-scroll-container>
+
+
+             
+           <div id="home">
+
+            <div id="popup-menu">
+                <div id="close-btn">&times;</div>
+
+                <div class="popup-nav">
+                <a href="./index.html" class="pop-menu-item">Home</a>
+                <a href="./about.html" class="pop-menu-item">About Me</a>
+                <a href="#contact" class="pop-menu-item">Contact</a>
                 </div>
             </div>
+   
+    <div id="nav">
+        <div class="masked-container">
+            <a href="">Naman Sharma</a>
+            <a href="" class="masked-layer">Naman Sharma</a>
+        </div>
+        
+        <div class="masked-container">
+            <h2 class="smalla menu" id="menu">Menu+<div class="line"></div></h2>
+            <h2 class="smalla menu masked-layer">Menu+<div class="line"></div></h2>
+        </div>
+
+        <div class="menu-items">
+            <div class="masked-container menu-item"><a href="">Contact</a><a href="" class="masked-layer">Contact</a></div>
+            <div class="masked-container menu-item"><a href="">About Me</a><a href="" class="masked-layer">About</a></div>
+        </div>
+    </div>
+
+    <div id="heading">
+        <div class="bounding">
+            <div class="masked-container">
+                <h1 class="be">Frontend</h1>
+                <h1 class="be masked-layer">Frontend</h1>
+            </div>
+        </div>
+        <div id="head2">
+            <div class="masked-container">
+                <h1 id="h12" class="be">Developer</h1>
+                <h1 class="be masked-layer" style="margin-left: 8rem;">Developer</h1>
+            </div>
+            <div class="masked-container">
+                <h5 class="smallh5">Based in React</h5>
+                <h5 class="smallh5 masked-layer">Based in React</h5>
+            </div>
+        </div>
+    </div>
+
+    <div id="smallheading">
+        <div class="masked-container">
+            <h5 class="smallh5">Available for Freelance</h5>
+            <h5 class="smallh5 masked-layer">Available for Freelance</h5>
+        </div>
+        <div class="masked-container">
+            <h5 class="smallh5">work from Sep 15'</h5>
+            <h5 class="smallh5 masked-layer">work from Sep 15'</h5>
+        </div>
+    </div>
+
+    <div id="home-footer">
+        <div class="masked-container">
+            <a href="" class="smalla">
+                <span>Hire Me<i class="ri-arrow-right-up-line"></i></span><div class="line"></div>
+            </a>
+            <a href="" class="smalla masked-layer">
+                <span>Hire Me<i class="ri-arrow-right-up-line"></i></span><div class="line"></div>
+            </a>
+        </div>
+
+        <div class="masked-container">
+            <a href="/assests/naman_resume.pdf" download="naman_sharma_resume.pdf" id="a2" class="smalla">
+                <span>Download Resume<i class="ri-arrow-right-up-line"></i></span><div class="line"></div>
+            </a>
+            <a href="/assests/naman_resume.pdf" download="naman_sharma_resume.pdf" id="a2" class="smalla masked-layer">
+                <span>Download Resume<i class="ri-arrow-right-up-line"></i></span><div class="line"></div>
+            </a>
+        </div>
+
+        <div class="down-icons smalla">
+            <div class="masked-container">
+                <div class="down-icon"><i class="ri-arrow-down-line" id="di"></i></div>
+                <div class="down-icon masked-layer"><i class="ri-arrow-down-line" ></i></div>
+            </div>
+        </div>
+    </div>
+</div>
     
             <div id="second">
                 
                 <div class="theplug elem" >
-                    <a href=""><img src="spotify1.png" alt="" id="plugimg"></a>
-                    <h1 class="theplugh">Spotify Clone</h1> <h6>2023</h6>
+                    <a href=""><img src="/images/trekInn.png" alt="" id="plugimg"></a>
+                    <h1 class="theplugh elemh" id="theplugh">TrekInn</h1> <h6>July-Dec 2025</h6>
                 </div>
                 <div class="exp elem">
-                    <a href="https://naman-everything-ecommerce-nine.vercel.app/"><img src="everything1.png" alt="" id="expimg"></a>
-                    <h1 class="exph">Everything</h1> <h6>2023</h6>
+                    <a href="https://naman-ats-resume-creator.vercel.app/"><img src="/images/ats-resume.png" alt="" id="expimg"></a>
+                    <h1 class="exph elemh">ATS-Zen</h1> <h6>Jan-May 2025</h6>
                 </div>
                 <div class="hudu elem">
-                    <a href="https://to-do-list-one-wine.vercel.app/"><img src="todo1.png" alt="" id="huduimg"></a>
-                    <h1 class="huduh">To-Do App</h1> <h6>2023</h6>
+                    <a href="https://to-do-list-one-wine.vercel.app/"><img src="images/Let's_talk.png" alt="" id="huduimg"></a>
+                    <h1 class="huduh elemh">Let's Talk</h1> <h6>Sep - 2024</h6>
                 </div>
-
                 
             </div>
     
             <div id="about">
                 
                 <div class="main">
-                    <img src="naman1.jpg" alt="">
+                    <img src="/images/naman1.jpg" alt="">
                     <div class="details">
                         <h3>
                             (about-me)
@@ -98,31 +153,34 @@
                 </div>
                 <div class="extra smalla">
                     <h2>(Forget to mention)</h2>
-                    <span><h1>Subscribe to my youtube channel <i class="ri-arrow-right-up-line"></i></span> <div class="line"></div></h1>
+                    <span><h1>START YOUR NEXT PROJECT WITH ME<i class="ri-arrow-right-up-line"></i></span> <div class="line"></div></h1>
                 </div>
             </div>
     
             <div id="main-footer">
                 <div class="left">
-                    <h5>2023</h5>
+                    <h5>2025</h5>
                 </div>
                 <div class="right">
-                    <h5 class="smalla">Instagram <div class="line"></div></h5>
-                    <h5 class="smalla">LinkedIn <div class="line"></div></h5>
-                    <h5 class="smalla">Twitter <div class="line"></div></h5>
-                    <h5 class="smalla"> Facebook <div class="line"></div></h5>
+                    <a href="https://www.linkedin.com/in/naman-sharma-a9a606216?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app" class="smalla">LinkedIn<div class="line"></div></a>
+                    <a href="https://www.instagram.com/naman_sharma_15?igsh=djg1Z3pma3F6ZjB5" class="smalla">Instagram <div class="line"></div></a>
+                    <a href="https://x.com/NamanSharm76917?t=gSLQ0Z5IEnguYOZiQ1lpDw&s=09" class="smalla">Twitter<div class="line"></div></a>
+                    <a href="https://github.com/namanguru123" class="smalla"> GitHub <div class="line"></div></a>
                 </div>
             </div>
         </div>
+    </div>
+    <footer></footer>
     
     
     <script src="https://cdn.jsdelivr.net/npm/locomotive-scroll@3.5.4/dist/locomotive-scroll.min.js"></script>
-    <script src="script.js"></script>
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js" integrity="sha512-Ic9xkERjyZ1xgJ5svx3y0u3xrvfT/uPkV99LBwe68xjy/mGtO+4eURHZBW2xW4SZbFrF1Tf090XqB+EVgXnVjw==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js" integrity="sha512-16esztaSRplJROstbIIdwX3N97V1+pZvV33ABoG1H2OyTttBxEGkTsoIVsiP1iaTtM8b3+hu2kB6pQ4Clr5yug==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+    
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    
     <script src="app.js"></script>
-    
 
-    
+ 
 </body>
 </html>
